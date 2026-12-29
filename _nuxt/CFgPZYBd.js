@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{t as e}from"./DrtXah0S.js";import{Bn as t,lr as n,qn as r}from"#entry";var i=r({__name:`[...slug]`,setup(r){return(r,i)=>(n(),t(e,{"doc-locale":`en`}))}});export{i as default};
